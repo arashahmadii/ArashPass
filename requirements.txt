@@ -1,0 +1,4 @@
+customtkinter
+Pillow
+argon2-cffi
+cryptography
